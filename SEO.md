@@ -35,9 +35,19 @@ The two scores appear as dots next to each title in the Content list.
 | Tab | |
 |---|---|
 | **General** | Site name (added as "Title \| Site name"), home page tagline ("Site name - tagline"), default description and share image, the company or person behind the site, social profiles. |
-| **Indexing** | Hide the whole site from search engines (for a test site), extra robots.txt rules, the text of llms.txt (instructions for AI assistants). |
-| **Redirects** | Send old addresses to new ones (301 permanent or 302 temporary). Search, delete, import a list (CSV), and see how often each is used. An old address ending in `*` covers everything that starts with it. |
+| **Indexing** | Hide the whole site from search engines (for a test site), extra robots.txt rules, the text of llms.txt (instructions for AI assistants), **what goes into the sitemap**, and the **RSS feed**. |
+| **Redirects** | Send old addresses to new ones (301 permanent or 302 temporary). Search, delete, import a list (CSV), and see how often each is used. An old address ending in `*` covers everything that starts with it. At the top, **Not found** lists every address that ended on "page not found" in the last 90 days, with hits and where visitors came from: **Redirect…** fills in a redirect, **Dismiss** removes it. |
 | **Check** | Every page, post and category that needs attention, your Key content first. |
+
+## Sitemap: choose what is in it
+
+**SEO › Indexing › Include in sitemap** has a tick box for each part of your site: Pages, Blog posts, News posts, Categories, Tags, extra collections (for example Portfolio) and the pages built into the site (such as the Blog and News overview pages). Unticked parts are left out of the sitemap; the pages stay online. To leave out a single page or post, use **Advanced › noindex** in its SEO card.
+
+Submit **/sitemap.xml** to Google Search Console; it lists the parts (for example /sitemap-blog.xml) and Google finds them itself. A sitemap file can hold up to 50,000 addresses, so thousands of posts are fine.
+
+## RSS feed
+
+Your posts are also published as an RSS feed, like on WordPress: **/feed/** (all posts) and per section, **/blog/feed/** and **/news/feed/**. Each post shows its featured image first, the author, categories and tags, and the full text or a summary. Under **SEO › Indexing › RSS feed** you can switch it off, choose how many posts it holds (5 to 100, 20 by default) and full text or summary.
 
 ## What your website gets automatically
 

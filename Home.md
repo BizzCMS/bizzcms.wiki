@@ -18,6 +18,7 @@ This wiki shows you how to use it, step by step.
 | **[[Blog and News]]** | Posts, sections, categories, tags, featured images, sponsored posts. |
 | **[[SEO]]** | The SEO panel, Auto-fill, checks, redirects and sitemaps. |
 | **[[Media and Images]]** | The media library and images in posts. |
+| **[[Caching and Speed]]** | The edge cache, its settings and how changes show right away. |
 | **[[Users and Security]]** | Roles, invitations, two-step login. |
 | **[[API and AI Assistants]]** | The REST API (closed by default) and MCP for AI assistants. |
 | **[[Plugins]]** | SEO, Google Analytics and more. |

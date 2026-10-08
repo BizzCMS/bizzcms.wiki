@@ -9,6 +9,7 @@
 - [[Blog and News]]
 - [[SEO]]
 - [[Media and Images]]
+- [[Caching and Speed]]
 
 **Admin**
 - [[Users and Security]]

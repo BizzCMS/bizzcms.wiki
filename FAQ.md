@@ -24,5 +24,14 @@ No, it is closed by default. You can open it for reading under Settings › API.
 **Light or dark?**
 Both. Switch in the sidebar.
 
+**Is it fast?**
+Yes. Pages are served from Cloudflare's edge cache, close to your visitors, and refreshed the moment you save ([[Caching and Speed]]).
+
+**Is there an RSS feed?**
+Yes, at /feed/ and per section, e.g. /blog/feed/ ([[SEO]]).
+
+**What if something breaks?**
+Visitors see a friendly page with a reference code; you find the details under Settings › Error log ([[Users and Security]]).
+
 **Where do I report a problem or ask for a feature?**
 Open an issue on [GitHub](https://github.com/BizzCMS/bizzcms/issues).

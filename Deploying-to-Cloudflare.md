@@ -47,6 +47,8 @@ Open `https://your-site.com/auth/register` and create your account: **the first 
 
 - Fill in **Admin › SEO › General**: site name, tagline and the company behind the site ([[SEO]]).
 - Check **Settings › API**: the API is closed by default, which is right for most sites ([[API and AI Assistants]]).
+- Check **Settings › Cache**: public pages are cached for 5 minutes by default and refreshed on every save ([[Caching and Speed]]).
+- Submit **/sitemap.xml** in Google Search Console.
 - Back up: Cloudflare D1 keeps a point-in-time history (Time Travel) of your database; export it regularly if you want your own copy.
 
 To update later: pull the new BizzCMS version, `npm install`, test locally, then `npx wrangler deploy --env production`.
