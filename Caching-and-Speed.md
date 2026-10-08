@@ -12,7 +12,8 @@ Every time you save something in the admin (a page, a post, an image, a setting,
 |---|---|---|
 | **Cache public pages** | on | Switch caching on or off for the whole site. |
 | **Keep pages for (minutes)** | 5 | How long a page is kept when nothing is saved. 0 = no caching for pages. |
-| **Keep sitemaps, feeds, robots.txt and llms.txt for (minutes)** | 60 | These change less often. |
+| **Keep sitemaps and feeds until content changes** | on | Sitemaps, feeds, robots.txt and llms.txt are built once and kept until you save something. Search engines still always get the current version. |
+| **Keep sitemaps, feeds, robots.txt and llms.txt for (minutes)** | 60 | Used when the box above is off. |
 | **Clear the cache now** | | Replaces every cached page straight away. |
 
 Saving these settings also clears the cache.
