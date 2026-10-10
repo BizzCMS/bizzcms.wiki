@@ -16,7 +16,7 @@ Yes, every text box has a **Visual | HTML | Preview** switch ([[Writing and Edit
 Yes. Posts keep their original dates, categories, tags and authors, and their old addresses keep working through the legacy fields and redirects ([[Blog and News]], [[SEO]]).
 
 **Does it work with AI assistants?**
-Yes, through the read-only MCP server, with an API key ([[API and AI Assistants]]).
+Yes, through the MCP server, with an API key. Assistants can read your content; if you allow it per collection, they can also write posts and pages and upload images ([[API and AI Assistants]]).
 
 **Is the API open to everyone?**
 No, it is closed by default. You can open it for reading under Settings › API.
