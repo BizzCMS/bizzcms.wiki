@@ -3,6 +3,7 @@
 - [[Home]]
 - [[Getting Started]]
 - [[Deploying to Cloudflare]]
+- [[Website on Netlify, Vercel or Cloudflare Pages]]
 
 **Using BizzCMS**
 - [[Writing and Editing]]

@@ -4,7 +4,10 @@
 Yes. It is open source under the MIT licence: use it, change it, host it yourself, also commercially. If you would like help, Ingenium offers setup and managed hosting; see [bizzcms.com](https://bizzcms.com/#pricing).
 
 **Do I need a server?**
-No. BizzCMS runs on Cloudflare Workers with D1 and R2. You need a Cloudflare account to put a site live ([[Deploying to Cloudflare]]).
+No. BizzCMS runs on Cloudflare Workers with D1 and R2. You need a Cloudflare account to put a site live; the **Deploy to Cloudflare** button sets it up for you ([[Deploying to Cloudflare]]).
+
+**Can my website run on Netlify, Vercel or Cloudflare Pages?**
+Yes. Keep BizzCMS on Cloudflare for editing and build the public website on any of them from your content; it rebuilds when you publish ([[Website on Netlify, Vercel or Cloudflare Pages]]).
 
 **Where is my content stored?**
 In your own Cloudflare account: the database in D1, images and files in R2.
